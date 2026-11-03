@@ -26,6 +26,15 @@ and embedded menu bar are not available on macOS"*. Auf dem Mac bleibt deshalb d
 gewohnte Titelleiste von macOS, und die Menüleiste steht darunter im Fenster. Alles
 andere sieht aus wie auf den Bildern hier und funktioniert genauso.
 
+### Zum Einstieg
+
+Für die ersten Stunden gibt es **[Einstiegsstunden.zip](../../releases/download/v3.2/Einstiegsstunden.zip)**
+(49 MB): ein Arbeitsblatt als PDF und Word und vier kurze Videos ohne Sprecher,
+zusammen gut vier Minuten. Sie zeigen, wie man das Programm einrichtet, eine Klasse
+mit Attributen und Methoden anlegt, Objekte davon erzeugt, speichert und
+Java-Quelltext exportiert. Das Blatt endet mit drei Aufgaben; die Lösungen gibt es
+für Lehrkräfte auf Anfrage.
+
 ## Was es kann
 
 ### Dunkel oder hell
