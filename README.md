@@ -15,9 +15,9 @@ eine ZIP-Datei, auspacken, starten.
 
 | | |
 |---|---|
-| Windows | `ARS-UML-Editor V3.2 starten.bat` doppelklicken |
-| macOS | `ARS-UML-Editor V3.2 starten.command` doppelklicken — beim ersten Mal einmalig `chmod +x` nötig, siehe LIESMICH |
-| überall | `java -jar ARS-UML-Editor-V3.2.jar` |
+| Windows | `ARS-UML-Editor V3.3 starten.bat` doppelklicken |
+| macOS | `ARS-UML-Editor V3.3 starten.command` doppelklicken — beim ersten Mal einmalig `chmod +x` nötig, siehe LIESMICH |
+| überall | `java -jar ARS-UML-Editor-V3.3.jar` |
 
 **Hinweis für macOS:** Das Aussehen der Fenster kommt seit V3.2 von der Bibliothek
 [FlatLaf](https://www.formdev.com/flatlaf/). Deren eigene Titelleiste mit
@@ -33,7 +33,8 @@ Für die ersten Stunden gibt es **[Einstiegsstunden.zip](../../releases/download
 zusammen gut vier Minuten. Sie zeigen, wie man das Programm einrichtet, eine Klasse
 mit Attributen und Methoden anlegt, Objekte davon erzeugt, speichert und
 Java-Quelltext exportiert. Das Blatt endet mit drei Aufgaben; die Lösungen gibt es
-für Lehrkräfte auf Anfrage.
+für Lehrkräfte auf Anfrage. Blatt und Videos zeigen V3.2, gelten aber genauso für
+V3.3.
 
 ## Was es kann
 
@@ -182,10 +183,15 @@ lässt die Akteure außen vor — genau das, was er aussagen soll.
 
 ### Dazu
 
-**Java-Quelltext in beide Richtungen.** Aus dem Klassendiagramm entstehen
-`.java`-Dateien mit Attributen, Konstruktor und auf Wunsch Gettern und Settern.
-Umgekehrt liest der Editor vorhandene `.java`-Dateien ein und zeichnet daraus ein
-Klassendiagramm — mit Vererbung und Assoziationen.
+**Quelltext in Java, Python und C#.** Aus dem Klassendiagramm entsteht je Klasse eine
+Datei mit Attributen, Konstruktor und leeren Methoden — auf Wunsch mit Gettern und
+Settern, in Python und C# als Properties. Im Diagramm stehen immer die Java-Typen,
+übersetzt wird erst beim Export: Aus `ArrayList<Konto>` wird `list[Konto]` oder
+`List<Konto>`. Was in der anderen Sprache kein Gegenstück hat, nennt der Editor
+hinterher.
+
+**Java-Quelltext einlesen.** Umgekehrt liest der Editor vorhandene `.java`-Dateien
+ein und zeichnet daraus ein Klassendiagramm — mit Vererbung und Assoziationen.
 
 **Export als PNG und als SVG.** Das Vektorbild bleibt beim Vergrößern scharf —
 für Arbeitsblätter, Beamer und Ausdruck; LibreOffice und Word fügen es ein wie
